@@ -49,5 +49,5 @@ Quick starting guide for new plugin devs:
 - [Github Sample Plugin](https://github.com/obsidianmd/obsidian-sample-plugin)
 - [Release repo](https://github.com/obsidianmd/obsidian-releases)
 - Obsidian Plugin Development Discord
-- [How to release](./How%20to%20release.md)
-- [bible api and source](./bible-api-and-source.md)
+- [How to release](./How%20to%20release)
+- [bible api and source](https://github.com/tim-hub/obsidian-bible-reference/blob/master/docs/bible-api-and-source.md)
