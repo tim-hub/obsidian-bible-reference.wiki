@@ -19,3 +19,17 @@
 
 ## How to use on iOS (iPhone + iPad)
 
+- Smart Punctuation on iOS will turn two–hyphens into an em—dash. This makes triggering **Bible Reference** not work.
+- [Read more here: Smart Punctuation not work well with Markdown](https://wolfewithane.com/how-to-make-two-hyphens-not-equal-an-em-dash-in-ios-13-and-ipad-os)
+- [more about this issue](https://github.com/tim-hub/obsidian-bible-reference/issues/105)
+
+### How to turn off Smart Punctuation:
+
+
+1. To turn off Smart Punctuation: Home > Settings > General > Keyboard > Smart Punctuation > Off.
+2. Or the ugly workaround: Type dash, space, dash and then delete the space.
+
+
+
+
+
