@@ -1,0 +1,1 @@
+Taking Bible Study notes easily in Obsidian, and suggesting the verses automatically with references. 
