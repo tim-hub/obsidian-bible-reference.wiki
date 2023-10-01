@@ -19,7 +19,8 @@
 
 ## Verse Reference Link Position
 
-![the ui setting for select reference link position](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/861c62ae-7437-4a22-8bad-281e8b732bb0)
+![the options in ui setting for select reference link position](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/96bd7928-029a-49d1-bc23-259c32670008)
+
 
 
 - Hide
