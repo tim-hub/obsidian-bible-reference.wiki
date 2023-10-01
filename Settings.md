@@ -22,6 +22,7 @@
 
 
 - Hide
+
 ![clean and bare bone version](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/d5d11fe1-de55-4f2f-a153-d1e81e70aff9)
 
 
