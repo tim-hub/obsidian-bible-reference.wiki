@@ -1,3 +1,8 @@
+![Obsidian Bible Reference Settings Overall](https://github.com/tim-hub/obsidian-bible-reference/blob/master/docs/obsidian-bible-reference-demo-setting.gif)
+
+> The setting UI may be extended frequenrly, the gif above maybe outdated, please check the latest plugin.
+
+
 ## Default Bible Version (language and translation)
 
 ![the setting ui of dropdown to select bible version](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/58cf66ff-4be7-4c36-aede-62089205d8ff)
