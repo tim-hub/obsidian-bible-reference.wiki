@@ -1,1 +1,1 @@
-Taking Bible Study notes easily in Obsidian, and suggesting the verses automatically with references. 
+[Obsidian Bible Reference](https://github.com/tim-hub/obsidian-bible-reference) - Taking Bible Study notes easily in Obsidian, and suggesting the verses automatically with references. 
