@@ -1,1 +1,24 @@
-- Verse Reference Link Position
+## Default Bible Version (language and translation)
+
+![the setting ui of dropdown to select bible version](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/58cf66ff-4be7-4c36-aede-62089205d8ff)
+
+
+
+
+## Verse Reference Link Position
+
+![the ui setting for select reference link position](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/861c62ae-7437-4a22-8bad-281e8b732bb0)
+
+- Header
+
+![how it will look like when in header](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/5e66f2bb-92cb-4f2f-8a43-90542065aeca)
+
+
+- Bottom
+
+![how it will look like when in bottom](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/a16ac741-ce9d-4d2b-911b-8621cbe5c9d9)
+
+
+- Both
+
+![how it will look like when in both positions](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/4e3fc4a5-ad8b-4b6b-9945-b8b3f8b9cdda)
