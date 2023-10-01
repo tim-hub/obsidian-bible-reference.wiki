@@ -20,6 +20,12 @@
 
 ![the ui setting for select reference link position](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/861c62ae-7437-4a22-8bad-281e8b732bb0)
 
+
+- Hide
+![clean and bare bone version](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/d5d11fe1-de55-4f2f-a153-d1e81e70aff9)
+
+
+
 - Header
 
 ![how it will look like when in header](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/5e66f2bb-92cb-4f2f-8a43-90542065aeca)
