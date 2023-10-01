@@ -4,7 +4,6 @@
 
 ![Obsidian Bible Reference Settings Overall](https://github.com/tim-hub/obsidian-bible-reference/blob/master/docs/obsidian-bible-reference-demo-setting.gif)
 
-- [How to Change Default Bible version](https://github.com/tim-hub/obsidian-bible-reference/wiki/How-to-use#how-to-change-bible-version)
 
 
 
@@ -12,6 +11,8 @@
 ## Default Bible Version (language and translation)
 
 ![the setting ui of dropdown to select bible version](https://github.com/tim-hub/obsidian-bible-reference/assets/2884320/58cf66ff-4be7-4c36-aede-62089205d8ff)
+
+- [How to Change Default Bible version](https://github.com/tim-hub/obsidian-bible-reference/wiki/How-to-use#how-to-change-bible-version)
 
 
 
