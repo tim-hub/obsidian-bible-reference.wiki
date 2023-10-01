@@ -2,7 +2,7 @@
 
 ![obsidian bible reference demo](https://raw.githubusercontent.com/tim-hub/obsidian-bible-reference/master/docs/obsidian-bible-reference-demo-setting.gif)
 
-1. Open `Settings`
+1. Open [`Settings`](https://github.com/tim-hub/obsidian-bible-reference/wiki/Settings)
 2. Click `Bible Version` in Plugin Options section
 3. Select the Bible Version you want to use
   1. Reference Position (Header, Bottom or Both)
