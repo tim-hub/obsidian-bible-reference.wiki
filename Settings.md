@@ -1,6 +1,10 @@
+> The setting UI may be extended frequenrly, some of the gif and screenshot in this page maybe not be latest, please check the latest plugin, and feel free to update this Wiki. 
+
+## Open Setting UI
+
 ![Obsidian Bible Reference Settings Overall](https://github.com/tim-hub/obsidian-bible-reference/blob/master/docs/obsidian-bible-reference-demo-setting.gif)
 
-> The setting UI may be extended frequenrly, the gif above maybe outdated, please check the latest plugin.
+
 
 
 ## Default Bible Version (language and translation)
